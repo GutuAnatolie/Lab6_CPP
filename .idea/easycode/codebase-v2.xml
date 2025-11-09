@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="com.obiscr.chatgpt.settings.EasyCodeState">
+    <option name="projectFiles" value="$PROJECT_DIR$/src/main/java/Locators/Locators.java;D:/teme/SEM7/CPP/lab6/untitled/src/test/java/runner/TestRunner.java;D:/teme/SEM7/CPP/lab6/untitled/src/test/java/steps/AddToCartSteps.java;D:/teme/SEM7/CPP/lab6/untitled/src/test/java/steps/CommonSteps.java;D:/teme/SEM7/CPP/lab6/untitled/src/test/java/steps/ContactFormSteps.java;D:/teme/SEM7/CPP/lab6/untitled/src/test/java/steps/HomePageSteps.java;D:/teme/SEM7/CPP/lab6/untitled/src/test/java/steps/Hooks.java;D:/teme/SEM7/CPP/lab6/untitled/src/test/java/steps/MainMenuSteps.java;D:/teme/SEM7/CPP/lab6/untitled/src/test/java/steps/QuickViewSteps.java;D:/teme/SEM7/CPP/lab6/untitled/src/test/java/steps/SocialMediaSteps.java;D:/teme/SEM7/CPP/lab6/untitled/target/cucumber-report.html" />
+  </component>
+</project>
